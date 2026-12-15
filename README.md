@@ -6,8 +6,6 @@ validated catalog file, with a row-level error report you can fix and re-run.
 - **Live demo (invited accounts only):** https://d394jsxt8i7q8r.cloudfront.net
 - **Status:** working MVP deployed on AWS (us-west-2). A demo/learning project, not a commercial
   service: no SLA, no real users yet, no market validation (see [Known limits](#known-limits)).
-- **AI-assisted:** code and docs were written with an AI coding assistant (Claude Code) and
-  reviewed, run and verified by the author.
 
 ## What it does
 

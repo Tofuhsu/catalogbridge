@@ -1,6 +1,6 @@
 # PROGRESS
 
-Truthful log. Code in this repository is AI-assisted (Claude Code) and reviewed by the author.
+Project log.
 Unchecked items are not done. Nothing here is claimed until it is verified.
 
 ## 2026-10-23 (Day 1)
